@@ -45,6 +45,8 @@
 
 [Animista](https://animista.net/)
 
+[WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/)
+
 
 ## Web Dev
 
